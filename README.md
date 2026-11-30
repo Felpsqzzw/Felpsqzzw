@@ -4,6 +4,11 @@
 
 Me chamo Felipe Vieira e sou de Curitiba (PR). Sou focado em **automações empresariais**: transformo processos manuais e repetitivos em fluxos rápidos e confiáveis usando **Power Platform**, código e **Inteligência Artificial**. Estou **aprendendo a programar** e evoluindo um pouco todo dia. Tenho certificados da **Claude Academy (Anthropic)** e do **Microsoft Learn**.
 
+🚀 **Foco atual:**
+- Automatizar processos com Power Automate e Power Apps
+- Aprender Python e JavaScript na prática
+- Usar IA (Claude) para criar soluções para empresas
+
 <p>
   <a href="https://www.linkedin.com/in/felipe-alexandre-vieira-/"><img src="https://img.shields.io/badge/LINKEDIN-Felipe_Vieira-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:felipe.vieira@biotrop.com.br"><img src="https://img.shields.io/badge/E--MAIL-Contato-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
