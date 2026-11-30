@@ -1,13 +1,15 @@
 ## 👨‍💻 Felipe Vieira
 
-`Automações Empresariais • IA • Desenvolvimento`
+`Curitiba 🇧🇷 • Aprendendo todo dia • Curioso por tecnologia`
 
-Me chamo Felipe Vieira e sou de Curitiba (PR). Sou focado em **automações empresariais**: transformo processos manuais e repetitivos em fluxos rápidos e confiáveis usando **Power Platform**, código e **Inteligência Artificial**. Estou **aprendendo a programar** e evoluindo um pouco todo dia. Tenho certificados da **Claude Academy (Anthropic)** e do **Microsoft Learn**.
+Oi! Eu sou o Felipe 👋 Moro em Curitiba e estou numa fase muito legal: **aprendendo a programar**, um pouco a cada dia. Gosto de entender como as coisas funcionam e de transformar ideias em algo que funcione de verdade. Este GitHub é onde eu registro essa jornada — cada projeto aqui é um passo a mais.
 
-🚀 **Foco atual:**
-- Automatizar processos com Power Automate e Power Apps
-- Aprender Python e JavaScript na prática
-- Usar IA (Claude) para criar soluções para empresas
+🧩 **Um pouco sobre mim:**
+- 📍 Moro em Curitiba (PR)
+- 🌱 Estou aprendendo a programar e evoluindo um pouco todo dia
+- 🤖 Curto muito Inteligência Artificial e uso o Claude como parceiro de estudos
+- 🎓 Já conquistei certificados na **Claude Academy** e no **Microsoft Learn**
+- 💬 Bora trocar ideia? Me chama no LinkedIn!
 
 <p>
   <a href="https://www.linkedin.com/in/felipe-alexandre-vieira-/"><img src="https://img.shields.io/badge/LINKEDIN-Felipe_Vieira-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
@@ -44,7 +46,3 @@ Me chamo Felipe Vieira e sou de Curitiba (PR). Sou focado em **automações empr
 
 <p>
   <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Felpsqzzw&show_icons=true&theme=tokyonight&border_color=30363d&bg_color=0d1117&locale=pt-br&card_width=495" />
-
----
-
-<p align="center"><i>⭐ Obrigado pela visita! Vamos conversar sobre automação? Me chama no LinkedIn.</i></p>
