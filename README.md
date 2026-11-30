@@ -44,5 +44,7 @@ Me chamo Felipe Vieira e sou de Curitiba (PR). Sou focado em **automações empr
 
 <p>
   <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Felpsqzzw&show_icons=true&theme=tokyonight&border_color=30363d&bg_color=0d1117&locale=pt-br&card_width=495" />
-  <img width="49%" src="https://streak-stats.demolab.com?user=Felpsqzzw&theme=tokyonight&background=0d1117&border=30363d&locale=pt_BR" />
-</p>
+
+---
+
+<p align="center"><i>⭐ Obrigado pela visita! Vamos conversar sobre automação? Me chama no LinkedIn.</i></p>
