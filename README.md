@@ -1,15 +1,15 @@
-## 👨‍💻 Felipe Vieira
+##  Felipe Vieira
 
 `Curitiba 🇧🇷 • Aprendendo todo dia • Curioso por tecnologia`
 
-Oi! Eu sou o Felipe 👋 Moro em Curitiba e estou numa fase muito legal: **aprendendo a programar**, um pouco a cada dia. Gosto de entender como as coisas funcionam e de transformar ideias em algo que funcione de verdade. Este GitHub é onde eu registro essa jornada — cada projeto aqui é um passo a mais.
+Oi! Eu sou o Felipe  Moro em Curitiba e estou numa fase muito legal: **aprendendo a programar**, um pouco a cada dia. Gosto de entender como as coisas funcionam e de transformar ideias em algo que funcione de verdade. Este GitHub é onde eu registro essa jornada — cada projeto aqui é um passo a mais.
 
 🧩 **Um pouco sobre mim:**
-- 📍 Moro em Curitiba (PR)
-- 🌱 Estou aprendendo a programar e evoluindo um pouco todo dia
-- 🤖 Curto muito Inteligência Artificial e uso o Claude como parceiro de estudos
-- 🎓 Já conquistei certificados na **Claude Academy** e no **Microsoft Learn**
-- 💬 Bora trocar ideia? Me chama no LinkedIn!
+-  Moro em Curitiba (PR)
+-  Estou aprendendo a programar e evoluindo um pouco todo dia
+-  Curto muito Inteligência Artificial e uso o Claude como parceiro de estudos
+-  Já conquistei certificados na **Claude Academy** e no **Microsoft Learn**
+-  Bora trocar ideia? Me chama no LinkedIn!
 
 <p>
   <a href="https://www.linkedin.com/in/felipe-alexandre-vieira-/"><img src="https://img.shields.io/badge/LINKEDIN-Felipe_Vieira-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
