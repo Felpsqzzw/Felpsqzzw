@@ -44,5 +44,25 @@ Oi! Eu sou o Felipe  Moro em Curitiba e estou numa fase muito legal: **aprendend
 
 ### 📊 Estatísticas
 
-<p>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Felpsqzzw&show_icons=true&theme=tokyonight&border_color=30363d&bg_color=0d1117&locale=pt-br&card_width=495" />
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Felpsqzzw/Felpsqzzw/output/generated/overview.svg" alt="Contribuições, commits, pull requests, issues, estrelas e seguidores" width="49%" />
+  <img src="https://raw.githubusercontent.com/Felpsqzzw/Felpsqzzw/output/generated/languages.svg" alt="Linguagens mais usadas nos repositórios públicos" width="49%" />
+</p>
+
+### 🏅 Conquistas
+
+<!-- ACHIEVEMENTS:START -->
+<table align="center">
+<tr><td align="center" width="150"><img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" width="72" alt="Quickdraw" /><br /><b>Quickdraw</b><br /><sub>Base · Conquistada</sub></td></tr>
+</table>
+<p align="center"><sub>1 conquistas · atualizado automaticamente</sub></p>
+<!-- ACHIEVEMENTS:END -->
+
+### 🐍 Contribuições
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Felpsqzzw/Felpsqzzw/output/github-contribution-grid-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/Felpsqzzw/Felpsqzzw/output/github-contribution-grid-snake.svg" alt="Cobrinha percorrendo o calendário de contribuições do GitHub" width="100%" />
+  </picture>
+</p>
