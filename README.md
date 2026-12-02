@@ -55,7 +55,7 @@ Oi! Eu sou o Felipe  Moro em Curitiba e estou numa fase muito legal: **aprendend
 <table align="center">
 <tr><td align="center" width="150"><img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" width="72" alt="Quickdraw" /><br /><b>Quickdraw</b><br /><sub>Base · Conquistada</sub></td></tr>
 </table>
-<p align="center"><sub>1 conquistas · atualizado automaticamente</sub></p>
+<p align="center"><sub>1 conquista · atualizado automaticamente</sub></p>
 <!-- ACHIEVEMENTS:END -->
 
 ### 🐍 Contribuições

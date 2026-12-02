@@ -244,7 +244,7 @@ def update_readme(achievements: list[dict], stats: dict | None) -> bool:
     block = (
         "<!-- ACHIEVEMENTS:START -->\n"
         + ("<table align=\"center\">\n" + "\n".join(rows) + "\n</table>\n" if rows else "<p align=\"center\"><sub>Nenhuma conquista ainda.</sub></p>\n")
-        + f'<p align="center"><sub>{len(achievements)} conquistas · atualizado automaticamente</sub></p>\n'
+        + f'<p align="center"><sub>{len(achievements)} {'conquista' if len(achievements) == 1 else 'conquistas'} · atualizado automaticamente</sub></p>\n'
         + "<!-- ACHIEVEMENTS:END -->"
     )
     text = README.read_text(encoding="utf-8")
