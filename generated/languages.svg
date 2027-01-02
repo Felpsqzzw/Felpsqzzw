@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="200" viewBox="0 0 495 200" role="img" aria-labelledby="t d">
+<title id="t">Linguagens mais usadas</title><desc id="d">Linguagens por bytes nos repositórios públicos de Felpsqzzw</desc>
+<style>.bg{fill:#ffffff;stroke:#d0d7de}.h{fill:#1f2328}.v{fill:#1f2328}.l{fill:#59636e}.c{fill:#8c959f}.tr{fill:#eaeef2}.ac{fill:#0969da}@media(prefers-color-scheme:dark){.bg{fill:#0d1117;stroke:#30363d}.h,.v{fill:#e6edf3}.l{fill:#8b949e}.c{fill:#6e7681}.tr{fill:#21262d}.ac{fill:#58a6ff}}text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}</style>
+<rect class="bg" x="0.5" y="0.5" width="494" height="199" rx="10" stroke-width="1"/>
+<text class="h" x="24" y="36" font-size="17" font-weight="600">Linguagens mais usadas</text>
+<clipPath id="bar"><rect x="24" y="54" width="447" height="10" rx="5"/></clipPath>
+<g clip-path="url(#bar)"><rect class="tr" x="24" y="54" width="447" height="10"/>
+<rect x="24.00" y="54" width="358.47" height="10" fill="#3178c6"/>
+<rect x="382.47" y="54" width="81.11" height="10" fill="#3572A5"/>
+<rect x="463.58" y="54" width="3.78" height="10" fill="#f1e05a"/>
+<rect x="467.36" y="54" width="3.64" height="10" fill="#663399"/>
+</g>
+<circle cx="30" cy="88" r="5" fill="#3178c6"/>
+<text class="l" x="42" y="92" font-size="13">TypeScript</text>
+<text class="v" x="236" y="92" font-size="13" font-weight="600" text-anchor="end">80,2%</text>
+<circle cx="266" cy="88" r="5" fill="#3572A5"/>
+<text class="l" x="278" y="92" font-size="13">Python</text>
+<text class="v" x="472" y="92" font-size="13" font-weight="600" text-anchor="end">18,1%</text>
+<circle cx="30" cy="114" r="5" fill="#f1e05a"/>
+<text class="l" x="42" y="118" font-size="13">JavaScript</text>
+<text class="v" x="236" y="118" font-size="13" font-weight="600" text-anchor="end">0,8%</text>
+<circle cx="266" cy="114" r="5" fill="#663399"/>
+<text class="l" x="278" y="118" font-size="13">CSS</text>
+<text class="v" x="472" y="118" font-size="13" font-weight="600" text-anchor="end">0,8%</text>
+</svg>
